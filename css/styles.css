@@ -1,0 +1,58 @@
+h1 {
+    color: green;
+}
+p {
+    font-style: italic;
+}
+.titulo {
+    color: red;
+    text-align: center;
+    font-size: 24px;
+}
+.caja {
+    background-color: yellow;
+    border: 2px solid blue;
+    padding: 10px;
+    margin: 15px;
+}
+#unico {
+    background-color: blue;
+    font-weight: bold;
+    border: 3px solid red;
+}
+#nuevo {
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius:30%;
+    padding: 10px 40px;
+    font-size: 16px;
+    cursor: progress;
+}
+.uno {
+    color: red;
+    font-size: 15px;
+    text-align: center;
+}
+.dos {
+    background-color: aqua;
+    margin: 10px;
+    padding: 1px;
+}
+.tres {
+    font-style: oblique;
+    border-radius: 30px;
+}
+.borde {
+    border: 2px solid black;
+}
+.fondo {
+    background-color: gray;
+}
+.esquinas {
+    border-radius: 15px;
+}
+.sombra {
+    box-shadow: 8px 7px 5px black;
+}
+
